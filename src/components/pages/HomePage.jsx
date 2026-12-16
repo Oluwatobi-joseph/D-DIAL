@@ -1,7 +1,7 @@
 export default function HomePage({ goToPage }) {
   return (
     <>
-      {/* HERO */}
+      {/* HERO - WITH PICTURE NOW */}
       <section className="hero">
         <div className="hero-content reveal">
           <span className="hero-badge">Derivature Design Impact & Associates Limited</span>
@@ -10,8 +10,14 @@ export default function HomePage({ goToPage }) {
           <p className="hero-desc">A Nigerian practice delivering considered architecture, design, and construction for residential, commercial and institutional clients.</p>
           <div className="hero-buttons">
             <button onClick={() => goToPage('services')} className="btn-primary">Explore Services →</button>
-            <button onClick={() => goToPage('services')} className="btn-outline">Our Approach</button>
+            <button onClick={() => goToPage('about')} className="btn-outline">Our Approach</button>
           </div>
+          {/* NEW: Hero image strip - catchy */}
+          {/* <div className="hero-img-strip reveal">
+            <img src="/public/architectural-design.jpg" alt="Modern D-Dial House" />
+            <img src="/public/about-team.jpg" alt="D-Dial Team on site" />
+            <img src="/public/building-development.jpg" alt="Construction" />
+          </div> */}
           <div className="hero-stats">
             <div><strong>3</strong><span>Offices Nationwide</span></div>
             <div><strong>7</strong><span>Core Services</span></div>
@@ -20,42 +26,43 @@ export default function HomePage({ goToPage }) {
         </div>
       </section>
 
-      {/* SERVICES PREVIEW - $10K STYLE, NO BLUR */}
+      {/* SERVICES PREVIEW - WITH PICTURES */}
       <section className="section">
         <div className="container">
           <div className="section-head reveal">
             <span className="section-label">OUR CORE SERVICES</span>
             <h2>Delivered With Precision —<br />From Concept To Completion.</h2>
           </div>
-
           <div className="services-grid">
             <div className="service-card reveal">
+              <img src="/public/plan-design-build.jpg" alt="Strategic Planning" className="card-img" />
               <span className="card-num">01</span>
               <h3>Strategic Planning</h3>
               <p>Feasibility, site analysis, and masterplanning to establish clear direction and long-term value.</p>
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
             <div className="service-card reveal">
+              <img src="/public/architectural-design.jpg" alt="Design & Architecture" className="card-img" />
               <span className="card-num">02</span>
               <h3>Design & Architecture</h3>
               <p>Context-driven design, from concept to detailed documentation, balancing innovation with buildability.</p>
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
             <div className="service-card reveal">
+              <img src="/public/building-development.jpg" alt="Construction & Delivery" className="card-img" />
               <span className="card-num">03</span>
               <h3>Construction & Delivery</h3>
               <p>Contract administration and build oversight ensuring quality, cost control, and timeline adherence.</p>
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
           </div>
-
           <div className="center-btn reveal">
             <button onClick={() => goToPage('services')} className="btn-primary">View All 7 Services →</button>
           </div>
         </div>
       </section>
 
-      {/* WHY D-DIAL - SOLID DARK TEAL, NO BLUR */}
+      {/* WHY D-DIAL */}
       <section className="section">
         <div className="container">
           <div className="blue-section">
@@ -67,6 +74,15 @@ export default function HomePage({ goToPage }) {
               <div className="why-card reveal"><strong>01</strong><h3>Design With Purpose</h3><p>Every design solves a real problem — for people, for place, for future.</p></div>
               <div className="why-card reveal"><strong>02</strong><h3>Transparent Process</h3><p>Clear pricing, clear timeline, no hidden cost. You always know where your project stands.</p></div>
               <div className="why-card reveal"><strong>03</strong><h3>Nationwide Reach</h3><p>Offices in Kaduna, Edo and Lagos — we go where your project is.</p></div>
+            </div>
+            {/* NEW: About teaser with real pic */}
+            <div className="why-about-teaser ">
+              <img src="/public/new-project-management .jpg" alt="D-Dial Team" />
+              <div>
+                <h3>Meet The Team Behind The Work</h3>
+                <p>Real people, real sites, real delivery. See how we work.</p>
+                <button onClick={() => goToPage('about')} className="btn-gold">About D-Dial →</button>
+              </div>
             </div>
           </div>
         </div>

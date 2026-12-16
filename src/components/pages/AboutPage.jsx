@@ -24,7 +24,7 @@ export default function AboutPage({ goToPage }) {
                 and design firm in Nigeria — Kaduna • 
                 Igarra, Edo • Ikorodu, Lagos. From plan, 
                 to design, to build, to finishing — we 
-                handle everything, so you no go stress.</p>
+                handle everything, so you don't stress.</p>
               <div className="commitment-box">
                 <h3>Our Mission</h3>
                 <p>To deliver luxury, durable and affordable buildings — on time, on budget, with zero stress.</p>

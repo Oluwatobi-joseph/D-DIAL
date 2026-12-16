@@ -80,7 +80,7 @@ export default function ServicesPage({ goToPage }) {
           </div>
           <div className="reveal">
             <span className="section-label">CONTACT US</span>
-            <h2 style={{ fontSize: '32px', marginTop: '12px' }}>We're Here To Discuss Your Next Project.</h2>
+            <h2 style={{ fontSize: '32px', marginTop: '12px' }}>We're Here To Discuss Your Dream Project.</h2>
             <div className="contact-item"><strong><FaMapMarkerAlt/> Kaduna Office</strong><p>No. 21 Federal Housing Estate, Gonin Gora, Kaduna. P.O Box 10533</p></div>
             <div className="contact-item"><strong><FaMapMarkerAlt/> Edo Office</strong><p>No. 31 Market Road, Igarra, Edo State</p></div>
             <div className="contact-item"><strong><FaMapMarkerAlt/> Lagos Office</strong><p>No. 10 Olatunbosun Olawale Street, Ladegboye, Ikorodu, Lagos State</p></div>

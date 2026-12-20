@@ -5,7 +5,7 @@ const allServices = [
   { num: '04', title: 'Interior Design', desc: 'Refined interiors that balance function, materiality, and experience for modern living and workspaces.', img: '/new-interior.jpg', tag: 'INTERIOR' },
   { num: '05', title: 'Model Design', desc: 'Physical scale models and 3D visualisation to help you see your building before we build it.', img: '/new-model-design.jpg', tag: '3D + MODEL' },
   { num: '06', title: 'General Distribution', desc: 'Procurement and distribution of building materials, fixtures and equipment from vetted suppliers nationwide.', img: '/new-general-distribution .jpg', tag: 'MATERIALS' },
-  { num: '07', title: 'General Contractors', desc: 'Reliable construction execution, civil works, renovations and refurbishment with certified contractors.', img: '/contractors .jpg', tag: 'CONSTRUCTION' },
+  { num: '07', title: 'General Contractors', desc: 'Reliable construction execution, civil works, renovations and refurbishment with certified contractors.', img: '/Contractors .jpg', tag: 'CONSTRUCTION' },
 ];
 import { FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 import { MdEmail, MdLocationOn, MdPhone } from "react-icons/md";
@@ -68,7 +68,7 @@ export default function ServicesPage({ goToPage }) {
           <div className="reveal">
             <span className="section-label">ABOUT D-DIAL</span>
             <h2 style={{ fontSize: '32px', marginTop: '12px' }}>Derivature Design Impact & Associates Limited</h2>
-            <img src="/public/new-about-pic.jpg" alt="D-Dial on site" className="about-inline-img" />
+            <img src="/new-about-pic.jpg" alt="D-Dial on site" className="about-inline-img" />
             <p style={{ marginTop: '16px', color: 'var(--text-muted)' }}>D-DIAL is a multidisciplinary architecture and design firm committed to creating impactful, sustainable, and functional built environments. Our team works collaboratively to deliver excellence at every stage — from planning to completion.</p>
             <div className="commitment-box">
               <h3>Our Commitment</h3>

@@ -12,7 +12,7 @@ export default function AboutPage({ goToPage }) {
       </section>
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
-          <img src="/new-about-pic.jpg" alt="D-Dial Team On Site" className="about-hero-img" />
+          <img src="/new-about-pic.JPG" alt="D-Dial Team On Site" className="about-hero-img" />
           <div className="contact-grid" style={{ marginTop: '32px' }}>
             <div className="reveal">
               <span className="section-label">WHO WE ARE</span>

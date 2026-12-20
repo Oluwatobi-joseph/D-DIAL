@@ -1,3 +1,5 @@
+import { FaWhatsapp } from "react-icons/fa";
+
 export default function HomePage({ goToPage }) {
   return (
     <>
@@ -87,6 +89,13 @@ export default function HomePage({ goToPage }) {
           </div>
         </div>
       </section>
+      <a href="https://wa.me/2348036445715?text=Hello%20D-DIAL!%20I%20want%20%to%20discuss%20my%20project."
+      target="_blank" rel="noreferrer" style={{ position:'fixed',
+        bottom:'20px', right:'20px', width: '56px', height:'56px', 
+        background:'#25D366', borderRadius:'50%', display:'flex',
+        alignItems:'center', justifyContent:'center', fontSize: '28px',
+        boxShadow:'0 4px 12px rgba(0,0,0, 0.3)', zIndex:'9999', textDecoration:'none'
+      }} ><FaWhatsapp/></a>
     </>
   );
 }

@@ -7,7 +7,7 @@ const allServices = [
   { num: '06', title: 'General Distribution', desc: 'Procurement and distribution of building materials, fixtures and equipment from vetted suppliers nationwide.', img: '/public/new-general-distribution .jpg', tag: 'MATERIALS' },
   { num: '07', title: 'General Contractors', desc: 'Reliable construction execution, civil works, renovations and refurbishment with certified contractors.', img: '/public/contractors .jpg', tag: 'CONSTRUCTION' },
 ];
-import { FaMapMarkerAlt } from "react-icons/fa";
+import { FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 import { MdEmail, MdLocationOn, MdPhone } from "react-icons/md";
 export default function ServicesPage({ goToPage }) {
   return (
@@ -89,7 +89,22 @@ export default function ServicesPage({ goToPage }) {
           </div>
         </div>
         <div className="container">
-          <form className="contact-form reveal" onSubmit={(e) => e.preventDefault()}>
+          <form className="contact-form reveal" onSubmit={async (e) => {e.preventDefault();
+            const form = e.target;
+            const name = form[0].value;
+            const phone = form[1].value;
+            const service = form[2].value;
+            const message = form[3].value;
+            const text = `Hello D-DIAL! New Message%0A%0AName: ${name}%0APhone: ${phone}%0ANeed: ${service}%0AMessage: ${message}`;
+              fetch("https://formsubmit.co/ajax/ddialcontactdesk@gmail.com",{
+                method: "POST",
+                headers: { "Content-Type":"application/json" },
+                body: JSON.stringify({ name, phone, service, message, _subject:
+                  "New D-DIAL Contact Message" }) }); 
+              window.open(`https://wa.me/2348036445715?text=${text}`, "_blank");
+                  alert('Message sent! WhatsApp has been opened.');
+                    form.reset();
+          }}>
             <input type="text" placeholder="Your Name" required />
             <input type="tel" placeholder="Phone Number" required />
             <select>
@@ -106,6 +121,13 @@ export default function ServicesPage({ goToPage }) {
           </form>
         </div>
       </section>
+      <a href="https://wa.me/2348036445715?text=Hello%20D-DIAL!%20I%20want%20%to%20discuss%20my%20project."
+      target="_blank" rel="noreferrer" style={{ position:'fixed',
+        bottom:'20px', right:'20px', width: '56px', height:'56px', 
+        background:'#25D366', borderRadius:'50%', display:'flex',
+        alignItems:'center', justifyContent:'center', fontSize: '28px',
+        boxShadow:'0 4px 12px rgba(0,0,0, 0.3)', zIndex:'9999', textDecoration:'none'
+      }} ><FaWhatsapp/></a>
     </>
   );
 }

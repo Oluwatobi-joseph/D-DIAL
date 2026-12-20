@@ -13,7 +13,7 @@ export default function Footer({ goToPage }) {
             Architecture • Construction • Design — built with 
             integrity across Nigeria.</p>
         </div>
-        <div>
+        {/* <div>
           <h4>Navigate</h4>
           <button onClick={() => goToPage('home')}>Home</button>
           <button onClick={() => goToPage('services')}>Services</button>
@@ -25,7 +25,7 @@ export default function Footer({ goToPage }) {
           <p>+234 815 492 7283<br />+234 803 644 5715<br />ddialcontactdesk@gmail.com</p>
           <p style={{ marginTop: '10px', fontSize: '13px' }}>
             Kaduna • Igarra, Edo • Ikorodu, Lagos</p>
-        </div>
+        </div> */}
       </div>
       <div className="footer-bottom">© 2026 D-Dial 
         Group — Derivature Design Impact & Associates 

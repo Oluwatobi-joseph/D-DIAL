@@ -68,7 +68,7 @@ export default function ServicesPage({ goToPage }) {
           <div className="reveal">
             <span className="section-label">ABOUT D-DIAL</span>
             <h2 style={{ fontSize: '32px', marginTop: '12px' }}>Derivature Design Impact & Associates Limited</h2>
-            <img src="/new-about-pic.jpg" alt="D-Dial on site" className="about-inline-img" />
+            <img src="/new-about-pic.JPG" alt="D-Dial on site" className="about-inline-img" />
             <p style={{ marginTop: '16px', color: 'var(--text-muted)' }}>D-DIAL is a multidisciplinary architecture and design firm committed to creating impactful, sustainable, and functional built environments. Our team works collaboratively to deliver excellence at every stage — from planning to completion.</p>
             <div className="commitment-box">
               <h3>Our Commitment</h3>

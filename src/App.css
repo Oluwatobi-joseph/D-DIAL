@@ -320,8 +320,14 @@ body.dark-mode .close-btn {
 
 .close-icon {
   font-size: 20px;
+  color: black;
 }
-
+/* .dark-mode-sidebar{
+  color: black;
+} */
+.light-mode-sidebar{
+  color: #ffff;
+}
 .sidebar-links {
   display: flex;
   flex-direction: column;
@@ -358,12 +364,14 @@ body.dark-mode .close-btn {
   padding: 13px;
   border-radius: 8px;
   border: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.5);
+  background: #1442384d;
   backdrop-filter: blur(10px);
   margin-bottom: 16px;
   font-weight: 600;
 }
-
+body.dark-mode .sidebar-theme{
+  background: rgba(255, 255, 255, 0.219);
+}
 .sidebar-phone,
 .sidebar-email,
 .sidebar-address {

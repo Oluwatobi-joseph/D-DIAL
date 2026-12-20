@@ -10,7 +10,7 @@ export default function Navbar({ isDark, toggleTheme, openSidebar, goToPage, cur
           <button onClick={() => goToPage('home')} className={currentPage === 'home' ? 'active' : ''}>Home</button>
           <button onClick={() => goToPage('about')} className={currentPage === 'about' ? 'active' : ''}>About</button>
           <button onClick={() => goToPage('services')} className={currentPage === 'services' ? 'active' : ''}>Services</button>
-          <button onClick={() => goToPage('quote')} className="nav-cta">Get A Quote</button>
+          {/* <button onClick={() => goToPage('quote')} className="nav-cta">Get A Quote</button> */}
         </nav>
         <div className="nav-actions">
           <button onClick={toggleTheme} className="theme-btn" aria-label="Toggle theme">

@@ -12,9 +12,9 @@ export default function Sidebar({ isOpen, closeSidebar, isDark, toggleTheme, goT
         </div>
         <nav className="sidebar-links">
           <button onClick={() => goToPage('home')}>Home <span>01</span></button>
-          <button onClick={() => goToPage('about')}>About <span>03</span></button>
-          <button onClick={() => goToPage('services')}>Services <span>02</span></button>
-          <button onClick={() => goToPage('quote')}>Get A Quote <span>04</span></button>
+          <button onClick={() => goToPage('about')}>About <span>02</span></button>
+          <button onClick={() => goToPage('services')}>Services <span>03</span></button>
+          {/* <button onClick={() => goToPage('quote')}>Get A Quote <span>04</span></button> */}
         </nav>
         {/* CATCHY: Small pic inside sidebar */}
         {/* <div className="sidebar-pic-box">
@@ -22,8 +22,8 @@ export default function Sidebar({ isOpen, closeSidebar, isDark, toggleTheme, goT
           <p>On site. On time. On point.</p>
         </div> */}
         <div className="sidebar-bottom">
-          <button onClick={toggleTheme} className="sidebar-theme">{isDark ? <div className="Sun">< FaSun/> <b>Light Mode</b></div>  
-            : <div className="Moon">< FaMoon/> <b>Dark Mode</b></div>}</button>
+          <button onClick={toggleTheme} className="sidebar-theme">{isDark ? <div className="Sun">< FaSun/> <b className="light-mode-sidebar">Light Mode</b></div>  
+            : <div className="Moon">< FaMoon/> <b className="dark-mode-sidebar">Dark Mode</b></div>}</button>
           {/* <p className="sidebar-phone">+234 815 492 7283</p>
           <p className="sidebar-email">ddialcontactdesk@gmail.com</p>
           <p className="sidebar-address">Kaduna • Edo • Lagos</p> */}

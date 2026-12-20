@@ -1,11 +1,11 @@
 const allServices = [
-  { num: '01', title: 'Architectural Design', desc: 'Concept to detailed design for residential, commercial, and mixed-use developments. Focused on context, structure, and long-term value.', img: '/public/new-architectural-design .jpg', tag: 'PLAN + DESIGN' },
-  { num: '02', title: 'Building Development', desc: 'Feasibility, site analysis, masterplanning and end-to-end development from first sketch to handover.', img: '/public/Build-construction .jpg', tag: 'DEVELOPMENT' },
-  { num: '03', title: 'Project Management', desc: 'Cost, timeline and quality control. We coordinate contractors, manage risk and deliver on schedule.', img: '/public/new-project-management .jpg', tag: 'MANAGEMENT' },
-  { num: '04', title: 'Interior Design', desc: 'Refined interiors that balance function, materiality, and experience for modern living and workspaces.', img: '/public/new-interior.jpg', tag: 'INTERIOR' },
-  { num: '05', title: 'Model Design', desc: 'Physical scale models and 3D visualisation to help you see your building before we build it.', img: '/public/new-model-design.jpg', tag: '3D + MODEL' },
-  { num: '06', title: 'General Distribution', desc: 'Procurement and distribution of building materials, fixtures and equipment from vetted suppliers nationwide.', img: '/public/new-general-distribution .jpg', tag: 'MATERIALS' },
-  { num: '07', title: 'General Contractors', desc: 'Reliable construction execution, civil works, renovations and refurbishment with certified contractors.', img: '/public/contractors .jpg', tag: 'CONSTRUCTION' },
+  { num: '01', title: 'Architectural Design', desc: 'Concept to detailed design for residential, commercial, and mixed-use developments. Focused on context, structure, and long-term value.', img: '/new-architectural-design .jpg', tag: 'PLAN + DESIGN' },
+  { num: '02', title: 'Building Development', desc: 'Feasibility, site analysis, masterplanning and end-to-end development from first sketch to handover.', img: '/Build-construction .jpg', tag: 'DEVELOPMENT' },
+  { num: '03', title: 'Project Management', desc: 'Cost, timeline and quality control. We coordinate contractors, manage risk and deliver on schedule.', img: '/new-project-management .jpg', tag: 'MANAGEMENT' },
+  { num: '04', title: 'Interior Design', desc: 'Refined interiors that balance function, materiality, and experience for modern living and workspaces.', img: '/new-interior.jpg', tag: 'INTERIOR' },
+  { num: '05', title: 'Model Design', desc: 'Physical scale models and 3D visualisation to help you see your building before we build it.', img: '/new-model-design.jpg', tag: '3D + MODEL' },
+  { num: '06', title: 'General Distribution', desc: 'Procurement and distribution of building materials, fixtures and equipment from vetted suppliers nationwide.', img: '/new-general-distribution .jpg', tag: 'MATERIALS' },
+  { num: '07', title: 'General Contractors', desc: 'Reliable construction execution, civil works, renovations and refurbishment with certified contractors.', img: '/contractors .jpg', tag: 'CONSTRUCTION' },
 ];
 import { FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 import { MdEmail, MdLocationOn, MdPhone } from "react-icons/md";

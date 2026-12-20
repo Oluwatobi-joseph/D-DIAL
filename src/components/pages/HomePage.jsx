@@ -35,21 +35,21 @@ export default function HomePage({ goToPage }) {
           </div>
           <div className="services-grid">
             <div className="service-card reveal">
-              <img src="/public/plan-design-build.jpg" alt="Strategic Planning" className="card-img" />
+              <img src="/plan-design-build.jpg" alt="Strategic Planning" className="card-img" />
               <span className="card-num">01</span>
               <h3>Strategic Planning</h3>
               <p>Feasibility, site analysis, and masterplanning to establish clear direction and long-term value.</p>
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
             <div className="service-card reveal">
-              <img src="/public/architectural-design.jpg" alt="Design & Architecture" className="card-img" />
+              <img src="/architectural-design.jpg" alt="Design & Architecture" className="card-img" />
               <span className="card-num">02</span>
               <h3>Design & Architecture</h3>
               <p>Context-driven design, from concept to detailed documentation, balancing innovation with buildability.</p>
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
             <div className="service-card reveal">
-              <img src="/public/building-development.jpg" alt="Construction & Delivery" className="card-img" />
+              <img src="/building-development.jpg" alt="Construction & Delivery" className="card-img" />
               <span className="card-num">03</span>
               <h3>Construction & Delivery</h3>
               <p>Contract administration and build oversight ensuring quality, cost control, and timeline adherence.</p>
@@ -77,7 +77,7 @@ export default function HomePage({ goToPage }) {
             </div>
             {/* NEW: About teaser with real pic */}
             <div className="why-about-teaser ">
-              <img src="/public/new-project-management .jpg" alt="D-Dial Team" />
+              <img src="/new-project-management .jpg" alt="D-Dial Team" />
               <div>
                 <h3>Meet The Team Behind The Work</h3>
                 <p>Real people, real sites, real delivery. See how we work.</p>

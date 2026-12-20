@@ -41,7 +41,7 @@ export default function AboutPage({ goToPage }) {
                 • Lagos coverage</p>
               <p style={{ marginTop: '16px' }}><MdPhone/>  0815 492 7283<br/><MdEmail/>  ddialcontactdesk@gmail.com</p>
               <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginTop: '16px' }}>
-                <button onClick={() => goToPage('quote')} className="btn-primary">Get A Quote →</button>
+                {/* <button onClick={() => goToPage('quote')} className="btn-primary">Get A Quote →</button> */}
                 <button onClick={() => goToPage('home')} className="btn-outline">← Back Home</button>
               </div>
             </div>

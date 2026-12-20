@@ -4,7 +4,7 @@ import Sidebar from './components/Sidebar';
 import HomePage from './components/pages/HomePage';
 import ServicesPage from './components/pages/ServicesPage';
 import AboutPage from './components/pages/AboutPage';
-import QuotePage from './components/pages/QuotePage';
+// import QuotePage from './components/pages/QuotePage';
 import Footer from './components/Footer';
 import './App.css';
 

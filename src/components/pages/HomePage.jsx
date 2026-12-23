@@ -21,9 +21,9 @@ export default function HomePage({ goToPage }) {
             <img src="/public/building-development.jpg" alt="Construction" />
           </div> */}
           <div className="hero-stats">
-            <div><strong>3</strong><span>Offices Nationwide</span></div>
-            <div><strong>7</strong><span>Core Services</span></div>
-            <div><strong>100%</strong><span>Client Focused</span></div>
+            <div><strong className="numbers">3</strong><span>Offices Nationwide</span></div>
+            <div><strong className="numbers">7</strong><span>Core Services</span></div>
+            <div><strong className="numbers">100%</strong><span>Client Focused</span></div>
           </div>
         </div>
       </section>
@@ -36,21 +36,22 @@ export default function HomePage({ goToPage }) {
             <h2>Delivered With Precision —<br />From Concept To Completion.</h2>
           </div>
           <div className="services-grid">
-            <div className="service-card reveal">
+            <div className="service-card" onClick={() => goToPage('services')}>
               <img src="/plan-design-build.jpg" alt="Strategic Planning" className="card-img" />
               <span className="card-num">01</span>
               <h3>Strategic Planning</h3>
-              <p>Feasibility, site analysis, and masterplanning to establish clear direction and long-term value.</p>
+              <p>Feasibility, site analysis, and masterplanning to 
+                establish clear direction and long-term value.</p>
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
-            <div className="service-card reveal">
+            <div className="service-card" onClick={() => goToPage('services')}>
               <img src="/architectural-design.jpg" alt="Design & Architecture" className="card-img" />
               <span className="card-num">02</span>
               <h3>Design & Architecture</h3>
               <p>Context-driven design, from concept to detailed documentation, balancing innovation with buildability.</p>
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
-            <div className="service-card reveal">
+            <div className="service-card" onClick={() => goToPage('services')}>
               <img src="/building-development.jpg" alt="Construction & Delivery" className="card-img" />
               <span className="card-num">03</span>
               <h3>Construction & Delivery</h3>
@@ -58,7 +59,7 @@ export default function HomePage({ goToPage }) {
               <button onClick={() => goToPage('services')}>Discover →</button>
             </div>
           </div>
-          <div className="center-btn reveal">
+          <div className="center-btn">
             <button onClick={() => goToPage('services')} className="btn-primary">View All 7 Services →</button>
           </div>
         </div>

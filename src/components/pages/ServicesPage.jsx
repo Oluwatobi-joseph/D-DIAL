@@ -32,7 +32,7 @@ export default function ServicesPage({ goToPage }) {
                     <span className="service-tag">{s.tag}</span>
                     <h3>{s.title}</h3>
                     <p>{s.desc}</p>
-                    <span className="service-cta">Get A Quote →</span>
+                    {/* <span className="service-cta">Get A Quote →</span> */}
                   </div>
                   {/* <span className="service-arrow">→</span> */}
                 </button>
@@ -50,7 +50,7 @@ export default function ServicesPage({ goToPage }) {
                 <p><MdPhone/> <b> 0815 492 7283</b> /
                   <b> 0803 644 5715</b></p>
               </div>
-              <button onClick={() => goToPage('quote')} className="btn-gold" style={{ width: '100%' }}>Book A Consultation →</button>
+              {/*  <button onClick={() => goToPage('quote')} className="btn-gold" style={{ width: '100%' }}>Book A Consultation →</button> */}
               <div className="side-box">
                 <strong>Our Offices</strong>
                 <p><b>Kaduna:</b> No. 21 Federal Housing Estate, Gonin Gora, Kaduna. P.O Box 10533</p>
@@ -76,7 +76,7 @@ export default function ServicesPage({ goToPage }) {
               <p>✓ Quality & Compliance Assurance</p>
               <p>✓ Client-Focused Collaboration</p>
             </div>
-            <button onClick={() => goToPage('about')} className="btn-primary" style={{ marginTop: '18px' }}>Read Full About →</button>
+            <button onClick={() => goToPage('about')} className="btn-primary-readabout" style={{ marginTop: '18px' }}>Read Full About →</button>
           </div>
           <div className="reveal">
             <span className="section-label">CONTACT US</span>
@@ -117,7 +117,7 @@ export default function ServicesPage({ goToPage }) {
               <option>General Contractors</option>
             </select>
             <textarea placeholder="Tell us about your project..." rows="4"></textarea>
-            <button className="btn-primary full">Send Message →</button>
+            <button className="btn-primary">Send Message →</button>
           </form>
         </div>
       </section>
